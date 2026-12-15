@@ -1,5 +1,13 @@
 /* BASIC COLOUR PALETTE */
 
+:root {
+    --midnight: #202735;
+    --steel-blue: #536B91;
+    --bordeaux: #A50044;
+    --warm-white: #F1EEE9;
+}
+
+ /* FIRST INTEGRATION OF COLOUR*/
 body {
-    background-color: #202735;
+    background-color: midnight;
 }

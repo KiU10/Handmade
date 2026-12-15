@@ -1,5 +1,5 @@
 # Handmade
-https://kiu10.github.io/Handmade/?test123
+https://kiu10.github.io/Handmade/
 
 # Purpose
 The purpose of this project is for me to learn programming and show how I did it, what milestones I achieved and what the code that I wrote looks like.

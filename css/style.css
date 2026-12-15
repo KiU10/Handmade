@@ -8,6 +8,7 @@
 }
 
  /* FIRST INTEGRATION OF COLOUR*/
+
 body {
     background-color: var(--midnight);
     color: var(--warm-white);
@@ -18,8 +19,6 @@ h1 {
     font-family: "Rubik Spray Paint", system-ui;
 }
  
-}
-
 p {
     color: var(--steel-blue);
 }

@@ -12,3 +12,11 @@ body {
     background-color: var(--midnight);
     color: var(--warm-white);
 }
+
+h1 {
+    color: var(--bordeaux);
+}
+
+p {
+    color: var(--steel-blue);
+}

@@ -9,5 +9,6 @@
 
  /* FIRST INTEGRATION OF COLOUR*/
 body {
-    background-color: midnight;
+    background-color: var(--midnight);
+    color: var(--warm-white);
 }

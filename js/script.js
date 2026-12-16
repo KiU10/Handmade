@@ -1,13 +1,15 @@
-
-<p id="demo"></p>
-​
-<script>
 function myFunction() {
-  let txt;
-  if (confirm("Click Okay to be stupid")) {
-    txt = "You fell for it haha";
+  let text;
+
+  if (confirm("Click OK if you are stupid")) {
+    text = "You fell for it haha";
   } else {
-    txt = "You are easily foolable";
+    text = "You are easily foolable";
   }
-  document.getElementById("demo").innerHTML = txt;
+
+  document.getElementById("demo").innerHTML = text;
 }
+
+document
+  .getElementById("button1")
+  .addEventListener("click", myFunction);

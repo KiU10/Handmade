@@ -1,5 +1,4 @@
-<button onclick="myFunction()">my first button</button>
-​
+
 <p id="demo"></p>
 ​
 <script>

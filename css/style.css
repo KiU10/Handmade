@@ -18,17 +18,17 @@ h1 {
     color: var(--warm-white);
     font-family: "Rubik Spray Paint", system-ui;
     font-weight: 500;
-    font-size: 2 rem;
+    font-size: 8 rem;
     text-decoration: underline;
     text-decoration-color: var(--bordeaux);
 }
  
 p {
     color: var(--steel-blue);
-    font-size: 1 rem;
+    font-size: 4 rem;
 }
 button {
-    font-size: 1.5 rem;
-    color: var(--bordeaux);
+    font-size: 6 rem;
+    button-color: var(--bordeaux);
     
 }
